@@ -51,6 +51,18 @@ read triggers. Keep metadata within the catalogue's scope.
 
 ## Updating records
 
+Record one structural choice per ADR when reversing it would require significant work, such as
+data migration, a public compatibility change, or coordinated changes across components.
+Trace relevant constraints and principles in **Context and Problem Statement** or **Decision
+Drivers**. Use documented options and reasons. If an existing ADR records only the chosen
+option, keep that option and state that other options were not recorded. Leave unknown metadata
+absent. Ownership or authorship does not establish who made the decision. For a proposed choice,
+keep the **Decision Outcome** pending until the choice is accepted.
+
+When an accepted choice establishes a global constraint, **Decision Outcome** may link directly
+to its [constraint record](registers.md). Keep the rationale in the ADR and the current rule in
+the constraint register. A constraint can stand on its own.
+
 Retain existing dates and filenames during format alignment: formatting alone does not
 establish a new decision date. Substantive updates can record their known update date.
 
@@ -64,3 +76,7 @@ entries, relationship metadata and inbound links together. Preserve existing IDs
 the task explicitly calls for renumbering or the catalogue's conventions require it.
 When moving a record to another catalogue, follow the target catalogue's identity rules
 while preserving its date.
+
+Before finishing, verify that the chosen option appears among the candidates, the rationale
+explains the choice, metadata and status agree with the body, and catalogue entries and
+relationships resolve. Remove unused placeholders.

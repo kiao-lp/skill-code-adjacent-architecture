@@ -1,7 +1,7 @@
 {
-  "name": "kiao-adr",
-  "version": "1.0.1",
-  "description": "kiao-adr skill",
+  "name": "code-adjacent-architecture",
+  "version": "2.0.0",
+  "description": "Architecture principles, global constraints, and decisions in extended MADR 4.0.0.",
   "targets": [
     "codex",
     "claude"
