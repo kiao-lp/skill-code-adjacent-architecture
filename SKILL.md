@@ -25,6 +25,9 @@ proceeding with a conflicting design.
 
 - Read [principle and constraint registers](references/registers.md) to locate, add, or update
   those records. It defines the shared metadata, fixed headings, and templates.
+- Read [principle quality criteria](references/principle-quality.md) only when changing or
+  evaluating a principle or the set of principles. Skip this reference when applying existing
+  principles to a design or decision.
 - Read [MADR 4.0.0](references/madr.md) and [catalogue extensions](references/extensions.md) to
   record or review a decision. Keep existing ADRs as history. A newly accepted ADR may link from
   **Decision Outcome** to a global constraint established by the choice.
